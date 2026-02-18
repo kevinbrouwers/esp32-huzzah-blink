@@ -1,0 +1,19 @@
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+
+# Ignore sdkconfig in subfolders too
+**/sdkconfig
+**/sdkconfig.old
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
